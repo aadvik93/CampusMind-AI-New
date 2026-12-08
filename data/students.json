@@ -1,0 +1,98 @@
+{
+  "STU001": {
+    "student_id": "STU001",
+    "name": "Aarav Sharma",
+    "department": "Computer Science & Engineering",
+    "semester": 6,
+    "cgpa": 8.4,
+    "attendance": {
+      "overall_percentage": 72.0,
+      "total_classes": 100,
+      "attended_classes": 72,
+      "courses": {
+        "CS601": {"name": "Artificial Intelligence", "attended": 28, "total": 40, "percentage": 70.0},
+        "CS602": {"name": "Database Management Systems", "attended": 30, "total": 40, "percentage": 75.0},
+        "CS603": {"name": "Computer Networks", "attended": 14, "total": 20, "percentage": 70.0}
+      }
+    },
+    "medical_certificate_submitted": true,
+    "medical_reason": "Dengue Fever with hospitalization certificate",
+    "fees_cleared": true,
+    "active_backlogs": 0,
+    "completed_courses": ["CS101", "CS201", "CS301", "CS401", "CS501"],
+    "skills": ["Python", "Machine Learning", "SQL", "Data Structures"],
+    "target_career": "Data Scientist"
+  },
+  "STU002": {
+    "student_id": "STU002",
+    "name": "Priya Patel",
+    "department": "Computer Science & Engineering",
+    "semester": 6,
+    "cgpa": 6.8,
+    "attendance": {
+      "overall_percentage": 61.0,
+      "total_classes": 100,
+      "attended_classes": 61,
+      "courses": {
+        "CS601": {"name": "Artificial Intelligence", "attended": 22, "total": 40, "percentage": 55.0},
+        "CS602": {"name": "Database Management Systems", "attended": 26, "total": 40, "percentage": 65.0},
+        "CS603": {"name": "Computer Networks", "attended": 13, "total": 20, "percentage": 65.0}
+      }
+    },
+    "medical_certificate_submitted": false,
+    "medical_reason": null,
+    "fees_cleared": true,
+    "active_backlogs": 1,
+    "completed_courses": ["CS101", "CS201", "CS301"],
+    "skills": ["HTML", "CSS", "Basic JavaScript"],
+    "target_career": "Web Developer"
+  },
+  "STU003": {
+    "student_id": "STU003",
+    "name": "Rohan Gupta",
+    "department": "Computer Science & Engineering",
+    "semester": 6,
+    "cgpa": 9.1,
+    "attendance": {
+      "overall_percentage": 88.0,
+      "total_classes": 100,
+      "attended_classes": 88,
+      "courses": {
+        "CS601": {"name": "Artificial Intelligence", "attended": 36, "total": 40, "percentage": 90.0},
+        "CS602": {"name": "Database Management Systems", "attended": 34, "total": 40, "percentage": 85.0},
+        "CS603": {"name": "Computer Networks", "attended": 18, "total": 20, "percentage": 90.0}
+      }
+    },
+    "medical_certificate_submitted": false,
+    "medical_reason": null,
+    "fees_cleared": true,
+    "active_backlogs": 0,
+    "completed_courses": ["CS101", "CS201", "CS301", "CS401", "CS501"],
+    "skills": ["Python", "Java", "Docker", "Kubernetes", "AWS", "FastAPI"],
+    "target_career": "Cloud Solutions Architect"
+  },
+  "STU004": {
+    "student_id": "STU004",
+    "name": "Neha Verma",
+    "department": "Information Technology",
+    "semester": 6,
+    "cgpa": 7.4,
+    "attendance": {
+      "overall_percentage": 78.0,
+      "total_classes": 100,
+      "attended_classes": 78,
+      "courses": {
+        "CS601": {"name": "Artificial Intelligence", "attended": 31, "total": 40, "percentage": 77.5},
+        "CS602": {"name": "Database Management Systems", "attended": 32, "total": 40, "percentage": 80.0},
+        "CS603": {"name": "Computer Networks", "attended": 15, "total": 20, "percentage": 75.0}
+      }
+    },
+    "medical_certificate_submitted": false,
+    "medical_reason": null,
+    "fees_cleared": false,
+    "active_backlogs": 0,
+    "completed_courses": ["CS101", "CS201", "CS301", "CS401"],
+    "skills": ["Python", "Pandas", "SQL", "Tableau"],
+    "target_career": "Business Analyst"
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "rules": [
+    {
+      "id": "RULE_EXAM_01",
+      "category": "EXAMINATION",
+      "name": "Standard Attendance Eligibility",
+      "priority": 10,
+      "description": "IF student attendance >= 75% AND fees cleared = True AND active backlogs <= 2 THEN student is fully eligible for semester exams.",
+      "condition": {
+        "min_attendance": 75.0,
+        "fees_cleared": true,
+        "max_backlogs": 2
+      },
+      "conclusion": {
+        "exam_eligible": true,
+        "status": "ELIGIBLE",
+        "hall_ticket_status": "APPROVED"
+      },
+      "reason": "Attendance meets or exceeds standard threshold (>= 75.0%), fee dues are cleared, and active backlogs are within permissible limits."
+    },
+    {
+      "id": "RULE_EXAM_02",
+      "category": "EXAMINATION",
+      "name": "Medical Condonation Exemption",
+      "priority": 20,
+      "description": "IF attendance is between 65% and 74.9% AND valid medical certificate submitted = True AND fees cleared = True THEN student is eligible under Medical Condonation.",
+      "condition": {
+        "min_attendance": 65.0,
+        "max_attendance": 74.99,
+        "medical_certificate_submitted": true,
+        "fees_cleared": true
+      },
+      "conclusion": {
+        "exam_eligible": true,
+        "status": "CONDITIONALLY_ELIGIBLE",
+        "hall_ticket_status": "PROVISIONAL_PENDING_DEAN_SIGN"
+      },
+      "reason": "Attendance is below 75% (shortfall), but within medical condonation bracket (65%-74.9%) with verified medical certificate."
+    },
+    {
+      "id": "RULE_EXAM_03",
+      "category": "EXAMINATION",
+      "name": "Fee Dues Hold",
+      "priority": 30,
+      "description": "IF attendance >= 75% BUT fees cleared = False THEN exam hall ticket is withheld until fee clearance.",
+      "condition": {
+        "min_attendance": 75.0,
+        "fees_cleared": false
+      },
+      "conclusion": {
+        "exam_eligible": false,
+        "status": "HELD_FOR_FEES",
+        "hall_ticket_status": "WITHHELD"
+      },
+      "reason": "Academic attendance threshold satisfied, but administrative fee dues are pending with the accounts office."
+    },
+    {
+      "id": "RULE_EXAM_04",
+      "category": "EXAMINATION",
+      "name": "Critical Attendance Debarment",
+      "priority": 40,
+      "description": "IF attendance < 65% (or < 75% without medical certificate) THEN student is debarred / detained from writing end-semester examinations.",
+      "condition": {
+        "max_attendance": 64.99
+      },
+      "conclusion": {
+        "exam_eligible": false,
+        "status": "DEBARRED",
+        "hall_ticket_status": "REJECTED"
+      },
+      "reason": "Attendance is critically below minimum statutory university regulations (< 65%). No condonation permissible under ordinance."
+    },
+    {
+      "id": "RULE_EXAM_05",
+      "category": "EXAMINATION",
+      "name": "Non-Medical Shortage Debarment",
+      "priority": 35,
+      "description": "IF attendance is between 65% and 74.9% BUT medical certificate is NOT submitted THEN exam eligibility is denied.",
+      "condition": {
+        "min_attendance": 65.0,
+        "max_attendance": 74.99,
+        "medical_certificate_submitted": false
+      },
+      "conclusion": {
+        "exam_eligible": false,
+        "status": "DEBARRED_NO_CERTIFICATE",
+        "hall_ticket_status": "REJECTED"
+      },
+      "reason": "Attendance is between 65% and 74.9%, but no formal medical justification was submitted before the cutoff deadline."
+    },
+    {
+      "id": "RULE_CAREER_01",
+      "category": "CAREER",
+      "name": "Campus Placement Drive Eligibility",
+      "priority": 10,
+      "description": "IF CGPA >= 7.5 AND active backlogs == 0 THEN student is cleared for Tier-1 campus placement drives.",
+      "condition": {
+        "min_cgpa": 7.5,
+        "max_backlogs": 0
+      },
+      "conclusion": {
+        "placement_tier": "TIER_1_ELIGIBLE",
+        "placement_status": "APPROVED"
+      },
+      "reason": "Meets academic cutoff (CGPA >= 7.5) with clean disciplinary and backlog record."
+    },
+    {
+      "id": "RULE_CAREER_02",
+      "category": "CAREER",
+      "name": "General Placement Eligibility",
+      "priority": 15,
+      "description": "IF CGPA >= 6.5 AND active backlogs <= 1 THEN student is cleared for General campus drives.",
+      "condition": {
+        "min_cgpa": 6.5,
+        "max_cgpa": 7.49,
+        "max_backlogs": 1
+      },
+      "conclusion": {
+        "placement_tier": "TIER_2_ELIGIBLE",
+        "placement_status": "APPROVED_CONDITIONAL"
+      },
+      "reason": "Meets general corporate recruitment eligibility criteria with at most 1 backlog."
+    },
+    {
+      "id": "RULE_CAREER_03",
+      "category": "CAREER",
+      "name": "Placement Ineligibility",
+      "priority": 25,
+      "description": "IF CGPA < 6.5 OR active backlogs > 1 THEN student must attend remedial counseling before placements.",
+      "condition": {
+        "max_cgpa": 6.49
+      },
+      "conclusion": {
+        "placement_tier": "INELIGIBLE_REMEDIAL_REQUIRED",
+        "placement_status": "HOLD"
+      },
+      "reason": "CGPA is below minimum corporate threshold (< 6.5) or multiple active backlogs present."
+    }
+  ]
+}

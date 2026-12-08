@@ -1,0 +1,123 @@
+{
+  "CS101": {
+    "code": "CS101",
+    "name": "Programming Fundamentals (C/Python)",
+    "semester": 1,
+    "credits": 4,
+    "prerequisites": [],
+    "department": "Computer Science",
+    "syllabus_modules": [
+      "Module 1: Variables, Types, Control Flow",
+      "Module 2: Functions, Recursion, Scope",
+      "Module 3: Pointers, Memory Allocation",
+      "Module 4: File I/O and Modular Programming"
+    ],
+    "description": "Foundational programming course introducing procedural logic and structured problem solving."
+  },
+  "CS201": {
+    "code": "CS201",
+    "name": "Data Structures & Algorithms",
+    "semester": 2,
+    "credits": 4,
+    "prerequisites": ["CS101"],
+    "department": "Computer Science",
+    "syllabus_modules": [
+      "Module 1: Arrays, Linked Lists, Stacks, Queues",
+      "Module 2: Trees, Binary Search Trees, AVL Trees",
+      "Module 3: Graphs, BFS, DFS, Shortest Paths",
+      "Module 4: Sorting, Searching, Complexity Analysis (Big-O)"
+    ],
+    "description": "Core algorithm design, asymptotic analysis, and linear/non-linear data representations."
+  },
+  "CS301": {
+    "code": "CS301",
+    "name": "Object-Oriented Programming (Java/C++)",
+    "semester": 3,
+    "credits": 4,
+    "prerequisites": ["CS101"],
+    "department": "Computer Science",
+    "syllabus_modules": [
+      "Module 1: Classes, Objects, Encapsulation",
+      "Module 2: Inheritance and Polymorphism",
+      "Module 3: Exception Handling and Generics",
+      "Module 4: Design Patterns and Multithreading"
+    ],
+    "description": "Object-oriented principles, design patterns, and enterprise software abstractions."
+  },
+  "CS401": {
+    "code": "CS401",
+    "name": "Database Management Systems",
+    "semester": 4,
+    "credits": 4,
+    "prerequisites": ["CS201"],
+    "department": "Computer Science",
+    "syllabus_modules": [
+      "Module 1: ER Modeling and Relational Algebra",
+      "Module 2: SQL, Constraints, Indexing",
+      "Module 3: Normalization (1NF to BCNF)",
+      "Module 4: Transaction Management, ACID, Concurrency Control"
+    ],
+    "description": "Relational schema design, declarative querying, indexing strategies, and transaction safety."
+  },
+  "CS501": {
+    "code": "CS501",
+    "name": "Discrete Mathematics & Probability",
+    "semester": 3,
+    "credits": 3,
+    "prerequisites": [],
+    "department": "Mathematics & CS",
+    "syllabus_modules": [
+      "Module 1: Propositional & Predicate Logic",
+      "Module 2: Set Theory, Relations, Functions",
+      "Module 3: Combinatorics and Graph Theory",
+      "Module 4: Probability Distributions and Bayes Theorem"
+    ],
+    "description": "Mathematical foundations for computation, formal proofs, and probabilistic reasoning."
+  },
+  "CS601": {
+    "code": "CS601",
+    "name": "Artificial Intelligence & Expert Systems",
+    "semester": 6,
+    "credits": 4,
+    "prerequisites": ["CS201", "CS501"],
+    "department": "Computer Science",
+    "syllabus_modules": [
+      "Module 1: Intelligent Agents and State-Space Search (A*, Minimax)",
+      "Module 2: Knowledge Representation and First-Order Predicate Logic",
+      "Module 3: Production Rule Systems and Inference Engines (Forward/Backward Chaining)",
+      "Module 4: Semantic Networks, Ontologies, Frame Systems",
+      "Module 5: Machine Learning Fundamentals and Expert Systems"
+    ],
+    "description": "Symbolic and sub-symbolic artificial intelligence, knowledge engineering, and rule-based systems."
+  },
+  "CS602": {
+    "code": "CS602",
+    "name": "Advanced Database Management Systems",
+    "semester": 6,
+    "credits": 3,
+    "prerequisites": ["CS401"],
+    "department": "Computer Science",
+    "syllabus_modules": [
+      "Module 1: Distributed Databases and 2PC",
+      "Module 2: NoSQL Systems (Document, Key-Value, Graph)",
+      "Module 3: Query Optimization and Execution Plans",
+      "Module 4: Data Warehousing and OLAP"
+    ],
+    "description": "Distributed data stores, non-relational databases, and large-scale analytical processing."
+  },
+  "CS603": {
+    "code": "CS603",
+    "name": "Computer Networks & Security",
+    "semester": 6,
+    "credits": 4,
+    "prerequisites": ["CS201"],
+    "department": "Computer Science",
+    "syllabus_modules": [
+      "Module 1: OSI & TCP/IP Reference Models",
+      "Module 2: Network Layer, IP Addressing, Routing Protocols",
+      "Module 3: Transport Layer, TCP Flow & Congestion Control",
+      "Module 4: Application Layer Protocols and Cryptography Basics"
+    ],
+    "description": "Network protocol stack, socket communication, routing algorithms, and transport safety."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "Data Scientist": {
+    "role": "Data Scientist",
+    "description": "Analyzes complex datasets to build predictive models, machine learning systems, and statistical insights.",
+    "required_skills": ["Python", "Machine Learning", "SQL", "Data Structures", "Statistics"],
+    "minimum_cgpa": 7.5,
+    "recommended_courses": ["CS201", "CS401", "CS501", "CS601"],
+    "certifications": ["TensorFlow Developer", "AWS Machine Learning", "Kaggle Competitions"]
+  },
+  "Cloud Solutions Architect": {
+    "role": "Cloud Solutions Architect",
+    "description": "Designs scalable, resilient cloud computing infrastructure, container orchestrations, and microservices.",
+    "required_skills": ["Python", "Java", "Docker", "Kubernetes", "AWS", "FastAPI"],
+    "minimum_cgpa": 7.0,
+    "recommended_courses": ["CS201", "CS301", "CS602", "CS603"],
+    "certifications": ["AWS Certified Solutions Architect", "CKA (Kubernetes Administrator)"]
+  },
+  "Full Stack Web Developer": {
+    "role": "Full Stack Web Developer",
+    "description": "Engineers responsive front-end applications, secure backend APIs, database schemas, and web deployments.",
+    "required_skills": ["HTML", "CSS", "JavaScript", "React", "Node.js", "SQL", "Git"],
+    "minimum_cgpa": 6.5,
+    "recommended_courses": ["CS101", "CS201", "CS401"],
+    "certifications": ["Meta Front-End Developer", "Full Stack Open"]
+  },
+  "AI / Machine Learning Engineer": {
+    "role": "AI / Machine Learning Engineer",
+    "description": "Builds and deploys scalable AI models, inference pipelines, knowledge-driven agents, and deep neural nets.",
+    "required_skills": ["Python", "Machine Learning", "Deep Learning", "PyTorch", "Data Structures", "Algorithms"],
+    "minimum_cgpa": 8.0,
+    "recommended_courses": ["CS201", "CS501", "CS601"],
+    "certifications": ["DeepLearning.AI Specialization", "NVIDIA Deep Learning Institute"]
+  },
+  "Business Analyst": {
+    "role": "Business Analyst",
+    "description": "Bridges business requirements with technology solutions through data visualization, metrics, and SQL.",
+    "required_skills": ["SQL", "Tableau", "PowerBI", "Python", "Excel", "Data Analysis"],
+    "minimum_cgpa": 7.0,
+    "recommended_courses": ["CS101", "CS401", "CS501"],
+    "certifications": ["Google Data Analytics", "Tableau Certified Desktop Specialist"]
+  }
+}
